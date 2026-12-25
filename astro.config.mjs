@@ -11,12 +11,13 @@ import remarkOnlyIfLatex from "./src/utils/remarkOnlyIfLatex";
 export default defineConfig({
 	site: "https://cmu.guide",
 	redirects: {
-		"/loabefore": "/loaintro/loabefore",
-		"/loahearing": "/loaintro/loahearing",
-		"/loahome": "/loaintro/loahome",
-		"/loaplanning": "/loaintro/loaplanning",
-		"/loareturn": "/loaintro/loareturn",
-		"/loaresources": "/loaintro/loaresources",
+		"/loaintro": "/leaves-of-absence",
+		"/loabefore": "/leaves-of-absence/loabefore",
+		"/loahearing": "/leaves-of-absence/loahearing",
+		"/loahome": "/leaves-of-absence/loahome",
+		"/loaplanning": "/leaves-of-absence/loaplanning",
+		"/loareturn": "/leaves-of-absence/loareturn",
+		"/loaresources": "/leaves-of-absence/loaresources",
 	},
 	markdown: {
 		remarkPlugins: [remarkMath, remarkOnlyIfLatex],

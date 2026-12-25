@@ -16,6 +16,7 @@ export const navigationConfig: readonly NavigationConfigSection[] = [
 			"dorms",
 			"meal-plans",
 			"MinimalPackingList",
+			"leaves-of-absence",
 		],
 	},
 	{
@@ -33,9 +34,5 @@ export const navigationConfig: readonly NavigationConfigSection[] = [
 	{
 		label: "Miscellaneous",
 		items: ["MoochingOffCMU", "shows"],
-	},
-	{
-		label: "Leaves of Absence",
-		items: ["loaintro"],
 	},
 ];

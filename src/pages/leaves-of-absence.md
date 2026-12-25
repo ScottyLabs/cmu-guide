@@ -1,12 +1,12 @@
 ---
-title: Intro
+title: Leaves of Absence
 description: Returning from an involuntary Leave of Absence.
 contributors:
   - name: Meabyn Bie
 layout: ../layouts/Layout.astro
 ---
 
-**It is highly recommended that you read the pages in the Leaves of Absence section in order from top to bottom**
+**It is highly recommended that you read the Leaves of Absence pages in order from top to bottom**
 
 ### This guide is helpful for CMU students who:
 - Are struggling with *any* experience that could necessitate an LOA (e.g. death in family, financial hardship, mental health concerns)
